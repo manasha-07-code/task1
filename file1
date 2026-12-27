@@ -1,2 +1,5 @@
 print("hello world")
+<<<<<<< HEAD
 
+=======
+>>>>>>> c526222 (feature1 file1)
